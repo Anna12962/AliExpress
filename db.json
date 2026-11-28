@@ -4,7 +4,7 @@
      "id":1,
       "name": "Eva",
       "age": 67,
-      "photo": "https://newsroom.porsche.com/dam/jcr:e83dc9b4-4d1f-4592-a02a-61be322c0f8b/Eva%20Lys%20bei%20den%20Australian%20Open%20(1).jpeg"
+      "photo": "https://newsroom.porsche.com/dam/jcr:e83dc9b4-4d1f-4592-a02a-61be322c0f8b/Eva%20Lys%20bei%20den%20Australian%20Open%20(1).jpeg",
       "balance": 15000,
       "address": "st.VillyPupkin, 27",
       "email": "evakoroleva228@gmail.com",
@@ -14,45 +14,45 @@
       {
         "products":[
           {"id": 2,
-            "name": "Пенал"
+            "name": "Пенал",
             "photo": "https://cdn.kasta.ua/image/345/s3/supplier_provided_link/feed/d31/802/77a/419/8e2/40f/6e3/8ae/4d0.jpeg"
-            "price": "200"
-            "discription": "Пенал для канцелярії"
+            "price": "200",
+            "discription": "Пенал для канцелярії",
           },
           
            {"id": 3,
-            "name": "Ручка"
-            "photo": "https://ak.ua/files/resized/products/19449.1800x1800w.jpg"
-            "price": "50"
-            "discription": "Ручка для письма"
+            "name": "Ручка",
+            "photo": "https://ak.ua/files/resized/products/19449.1800x1800w.jpg",
+            "price": "50",
+            "discription": "Ручка для письма",
           },
 
            {"id": 4,
-            "name": "Рюкзак"
-            "photo": "https://yes-tm.com/image/catalog/product/559756.jpg"
-            "price": "1500"
-            "discription": "Рюкзак для речей"
+            "name": "Рюкзак",
+            "photo": "https://yes-tm.com/image/catalog/product/559756.jpg",
+            "price": "1500",
+            "discription": "Рюкзак для речей",
           },
 
            {"id": 5,
-            "name": "Лінійка"
-            "photo": "https://vista.ua/image/catalog/950579.jpg"
-            "price": "55"
-            "discription": "Лінійка довга"
+            "name": "Лінійка",
+            "photo": "https://vista.ua/image/catalog/950579.jpg",
+            "price": "55",
+            "discription": "Лінійка довга",
           },
 
            {"id": 6,
-            "name": "Олівець"
-            "photo": "https://images.avrora.ua/images/detailed/44/83084_001.JPG"
-            "price": "25"
-            "discription": "Олівець звичайний"
+            "name": "Олівець",
+            "photo": "https://images.avrora.ua/images/detailed/44/83084_001.JPG",
+            "price": "25",
+            "discription": "Олівець звичайний",
           },
 
         {"id": 7,
-            "name": "Гумка"
-            "photo": "https://cdn.27.ua/original/97/ab/1087403_1.jpeg"
-            "price": "35"
-            "discription": "Гумка для олівця"
+            "name": "Гумка",
+            "photo": "https://cdn.27.ua/original/97/ab/1087403_1.jpeg",
+            "price": "35",
+            "discription": "Гумка для олівця",
           }
 
 ]
