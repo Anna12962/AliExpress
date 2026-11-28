@@ -10,39 +10,7 @@
       "email": "evakoroleva228@gmail.com",
       "password": "228evA822"
     }
-   {
-     "id":2,
-      "name": "Andrii",
-      "age": 48,
-      "photo": "https://newsroom.porsche.com/dam/jcr:e83dc9b4-4d1f-4592-a02a-61be322c0f8b/Eva%20Lys%20bei%20den%20Australian%20Open%20(1).jpeg"
-      "balance": 1000,
-      "address": "st.VillyPupkin, 21",
-      "email": "dddriii@gmail.com",
-      "password": "228Andriy822"
-   }
 ]
       {
         "products":[
-          {
-      "id":3,
-      "name": "Apple",
-      "photo": "https://healthjade.net/wp-content/uploads/2017/10/apple-fruit.jpg",
-      "price": "27",
-       "discription":"An apple is a widely cultivated edible fruit from the Malus domestica tree, valued for its crisp texture, balanced sweetness, and versatility in fresh eating, cooking, and long-term storage.",
-}
-{
-          "id":4,
-      "name": "Orange",
-      "photo": "https://tse1.mm.bing.net/th/id/OIP.4bjDmE3qEOSpHSbb8KWriAHaGN?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
-      "price": "227",
-       "discription": "An orange is a citrus fruit known for its sweet-tart flavor, high vitamin C content, and wide use in fresh eating, juices, and cooking."
-      }
-{
-       "id":5,
-      "name": "Strawberry",
-      "photo": "https://tse1.mm.bing.net/th/id/OIP.hxCZcXMwGhvMDq2FnrAaQAHaE7?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
-      "price": "337",
-       "discription": "A strawberry is a sweet, aromatic, nutrient-rich fruit known for its bright red color, distinctive seeds on the surface, and wide use in fresh eating, desserts, preserves, and agriculture.",
-      }
-]
-}
+    
