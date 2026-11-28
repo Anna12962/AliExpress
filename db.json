@@ -10,7 +10,7 @@
       "email": "evakoroleva228@gmail.com",
       "password": "228evA822"
     }
-]
+],
       {
         "products":[
           {"id": 2,
@@ -19,7 +19,7 @@
             "price": "200"
             "discription": "Пенал для канцелярії"
           },
-          }{
+          
            {"id": 3,
             "name": "Ручка"
             "photo": "https://ak.ua/files/resized/products/19449.1800x1800w.jpg"
